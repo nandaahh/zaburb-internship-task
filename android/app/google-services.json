@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "249784241411",
+    "project_id": "guard-app-993a0",
+    "storage_bucket": "guard-app-993a0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249784241411:android:821f920f67b6195254ad36",
+        "android_client_info": {
+          "package_name": "com.example.guard_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAmRyLwU2wWSlDbRjQ1rk8rZB095VvWEs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
